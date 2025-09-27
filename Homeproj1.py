@@ -1,1 +1,2 @@
-print ("Привет!", input() , "Пряитно познакомиться")
+username = input("Как Вас зовут?\n")
+print("Привет,",username)
